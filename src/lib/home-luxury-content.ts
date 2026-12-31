@@ -16,8 +16,8 @@ export type LuxuryCard = {
 
 export const TRUST_SIGNALS = [
 		{
-		value: "5.0★",
-		label: "Realtor.com (50 reviews)",
+		value: "4.9★",
+		label: "Realtor.com (51 reviews, December 2026)",
 	},
 	{
 		value: "Since 2008",
